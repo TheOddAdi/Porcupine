@@ -13,8 +13,12 @@ private:
     char advance();
     char peek();
     char peekNext();
+    char peekNextNext();
     void skipWhitespace();
     void skipComments();
+    bool isIdentifierStart(char c);
+    bool isIdentifierPart(char c);
+    bool isPunctuation(char c);
 
 public:
     Lexer(std::string code) : sourceCode(code) {
